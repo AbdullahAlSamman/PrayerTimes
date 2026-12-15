@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew app:testDebugUnitTest:*)",
+      "Bash(./gradlew app:assembleDebug:*)",
+      "Bash(./gradlew app:lint:*)",
+      "Bash(gh issue view:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh pr list:*)"
+    ],
+    "deny": [
+      "Read(./local.properties)",
+      "Read(./app/google-services.json)"
+    ]
+  }
+}
