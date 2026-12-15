@@ -16,7 +16,11 @@ ksp {
 
 configure<ApplicationExtension> {
     namespace = "com.gals.prayertimes"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.gals.prayertimes"
